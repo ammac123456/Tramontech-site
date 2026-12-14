@@ -1,0 +1,56 @@
+TRAMONTECH — SITE ET LOGOS
+==========================
+
+CONTENU DU DOSSIER
+
+index.html                          Le site complet (une seule page).
+assets/favicon.svg                  Icône de l'onglet du navigateur.
+assets/favicon-32.png               Icône de l'onglet (anciens navigateurs).
+assets/apple-touch-icon.png         Icône quand on ajoute le site à l'écran d'accueil d'un iPhone.
+assets/image-partage.png            Image affichée quand on partage le lien (Facebook, WhatsApp, SMS…).
+assets/logos/logo-couleur.svg/.png  Logo principal, pour les fonds clairs.
+assets/logos/logo-blanc.svg/.png    Logo pour les fonds foncés (bleu nuit, photo sombre).
+assets/logos/icone.svg              Symbole seul (vent + curseur) sur fond bleu nuit, coins arrondis.
+assets/logos/icone-reseaux-sociaux.png  Symbole carré 1024 px : photo de profil Facebook, fiche Google, WhatsApp Business.
+
+Les SVG sont nets à toutes les tailles : utilise-les dès que possible.
+Les PNG ont un fond transparent (sauf les icônes).
+
+
+AVANT DE PUBLIER : À REMPLACER DANS index.html
+
+Ouvre index.html dans un éditeur de texte (VS Code par exemple) et cherche le caractère [
+pour trouver chaque champ :
+
+[TON NUMÉRO]            Ton numéro de téléphone (il apparaît aussi dans les liens tel:).
+[ton.email@exemple.fr]  Ton adresse e-mail (aussi dans le lien mailto: du formulaire).
+[TON NOM]               Ton nom et prénom (obligatoire dans les mentions légales).
+[ADRESSE]               Ton adresse professionnelle.
+[NUMÉRO SIRET]          Ton numéro SIRET.
+[NOM, ADRESSE ET TÉLÉPHONE DE L'HÉBERGEUR]   Les infos de l'hébergeur choisi.
+[TON-DOMAINE]           Ton nom de domaine (ex. tramontech.fr), pour l'image de partage.
+
+
+POUR METTRE EN LIGNE
+
+1. Choisis un hébergeur de sites statiques (beaucoup ont une offre gratuite).
+2. Envoie tout le dossier (index.html + le dossier assets) : garde la même organisation.
+3. Relie ton nom de domaine à l'hébergeur (rubrique « domaine personnalisé »).
+4. Complète les mentions légales avec les infos de l'hébergeur.
+
+
+CHARTE GRAPHIQUE
+
+Couleurs
+  Bleu Tramontane   #1F5E8C   couleur principale
+  Bleu nuit         #13263A   textes, fonds foncés
+  Soleil catalan    #E8892B   accent (boutons, numéro de téléphone) — texte bleu nuit dessus, jamais blanc
+  Orange texte      #C9661A   le « tech » du logo sur fond clair
+  Sable             #F7F2EA   fonds
+  Blanc             #FFFFFF
+
+Polices (gratuites, Google Fonts)
+  Outfit    titres et logo
+  Nunito    textes
+
+Règle d'or : jamais de texte plus petit que 16 px à l'écran ni 11 pt à l'impression.
